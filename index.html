@@ -539,7 +539,7 @@ button:active { transform: translateY(1px); }
   font-size: 0.83rem;
 }
 .dasha-row:last-child { border-bottom: none; }
-button.dasha-row:hover { background: var(--brass-soft); }
+button.dasha-row:not(.selected):hover { background: var(--brass-soft); }
 .dasha-row.selected { background: var(--ink); color: var(--surface); }
 .dasha-row.selected .dasha-dates,
 .dasha-row.selected .dasha-dur { color: rgba(255, 253, 248, 0.78); }
